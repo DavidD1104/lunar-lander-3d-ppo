@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+
+# Modelo entrenado (se regenera con aterrizaje.py)
+ppo_lunar3d.zip
